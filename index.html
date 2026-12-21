@@ -36,6 +36,22 @@ button,input,select,textarea{font:inherit}
 .tile .nm{font-size:14px;font-weight:600;color:#333;line-height:1.3}
 .tile .cnt{position:absolute;top:10px;right:10px;background:var(--k);color:var(--y);font-weight:800;font-size:13px;border-radius:99px;padding:2px 9px}
 .tile.zero .cnt{background:#ddd;color:#777}
+.lgrid{display:grid;gap:10px}
+.ltile{display:block;position:relative;background:var(--y);color:var(--k);border-radius:16px;padding:18px 48px 16px 18px;border:3px solid var(--y)}
+.ltile:active{border-color:var(--w)}
+.ltile .ln{font-size:22px;font-weight:900;letter-spacing:-.5px;line-height:1.2}
+.ltile .lc{font-size:14px;font-weight:700;margin-top:6px}
+.ltile .arr{position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:34px;font-weight:900}
+.lbar{display:flex;gap:8px;align-items:flex-end;margin-top:14px;flex-wrap:wrap}
+.lbar label{width:100%;font-size:14px;font-weight:800;color:var(--y)}
+.lbar select{flex:1;min-width:0;min-height:50px;border-radius:10px;border:2px solid var(--y);background:var(--k2);color:var(--w);padding:8px 10px;font-size:16px;font-weight:800}
+.lbar .btn.sm{height:50px}
+.lname{width:100%;min-height:40px;border-radius:8px;border:2px solid var(--k3);background:var(--k);color:var(--w);padding:6px 10px;font-size:16px;font-weight:800}
+.lname:focus{outline:none;border-color:var(--y)}
+.arow .op.num{min-width:34px;padding:4px 6px}
+.lrow{flex-wrap:wrap}.lrow .lname{flex:1 1 calc(100% - 56px);min-width:0;width:auto}.lrow .ls{flex:1 1 auto;padding-left:44px;color:var(--g);font-size:13px}
+.arow .op.off{background:var(--k3);color:var(--g)}
+.lbl .ln{font-size:11px;font-weight:900;margin-top:6px}
 /* error list */
 .ophead{background:var(--y);color:var(--k);border-radius:16px;padding:16px 18px;margin-top:16px}
 .ophead .op{font-size:34px;font-weight:900;line-height:1;letter-spacing:-1px}
@@ -141,24 +157,24 @@ button,input,select,textarea{font:inherit}
   "v": 2,
   "wraps": {
    "admin": {
-    "salt": "0WfWAtkD5qpJ6z5UXW6Pkg==",
-    "iv": "moziMg+TbpXQu2PK",
-    "ct": "7mR8AWeSt0NaJHEmmWZE4Ym3wdodfe40ypERo7g53+j158X65JX4oc10x2y2HVuo"
+    "salt": "H1XURo5EU6RfmTsCA+DoCA==",
+    "iv": "DAvfwg3rXFIoWi59",
+    "ct": "ECTCxIQ0Lz0y8HZjs1Uy1bz6hpn8BGKXV8LbAPGIhOpWRKawuq7vG48Ck+q9f9/U"
    },
    "user": {
-    "salt": "cFDupBc0XbOKWQcXsPPpoQ==",
-    "iv": "ZH4QKXW0Hqh++4Ao",
-    "ct": "yKcaNBlVeTfDbHA2tdhTE58XRqV3trQ3xah5f5xCwvl6ElHsgLMArFZlzsfPbBAd"
+    "salt": "ueDOEJIpagAw5yPqAZR3rQ==",
+    "iv": "XGw7hYKA/992gcdd",
+    "ct": "wBPOIWi/+lVKYLb1byktfm3BNVs5K/xkl/AhHqvrbSHDUFNLqu4uIjPw9Jjm1dHe"
    }
   },
-  "iv": "sO31HP1bLUqZP2bY",
-  "ct": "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"
+  "iv": "2ACQyD+O/quMBZhi",
+  "ct": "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"
  },
  "adm": {
   "w": {
-   "salt": "JickR9HqwBpCsJKL/lQTPA==",
-   "iv": "JezxlfyM+r5iOpk8",
-   "ct": "uEdYhK8spFDp3n9VNvoOs2OQN2DayxxdlO4/a4i7VrlLqFPwYM8pbH+qtJSZVIxg"
+   "salt": "ErnYgv96aJKv/tS9SVgnVA==",
+   "iv": "+8murRqN3jqngBTF",
+   "ct": "G4qj0OkDWilSf0jJruHyoO9ke9WLXPEgHAzGgN1vhAfcCf6zkDKBq5MI+b4Jdh7Y"
   }
  }
 }</script>
@@ -219,7 +235,7 @@ function start(plain){
   EMBED=plain;var draft=null;
   try{draft=JSON.parse(localStorage.getItem(LS_KEY)||'null');}catch(e){}
   if(draft&&draft.ver!==EMBED.ver&&!(draft.edited>EMBED.edited)) {draft=null;localStorage.removeItem(LS_KEY);}
-  D=draft||clone(EMBED);
+  D=norm(draft||clone(EMBED));try{CL=sessionStorage.getItem('epqr.cl')||'';}catch(e){}
   if(!window._routed){window._routed=1;window.addEventListener('hashchange',route);}
   route();
 }
@@ -235,8 +251,27 @@ function ytId(u){
   var m=u.match(/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/|v\/))([\w-]{11})/);
   return m?m[1]:'';
 }
-function opOf(code){for(var i=0;i<D.ops.length;i++) if(D.ops[i].op===code) return D.ops[i]; return null;}
-function itemsOf(code){return D.items.filter(function(x){return x.op===code;});}
+/* ───────── 라인 (여러 라인) ───────── */
+var CL='';
+function norm(d){
+  if(!d)return d;
+  if(!d.lines||!d.lines.length){d.lines=[{id:'L1',name:d.line||'라인 1'}];}
+  if(!d.lseq){d.lseq=d.lines.reduce(function(m,l){var n=+String(l.id).replace(/\D/g,'')||0;return Math.max(m,n);},0);}
+  var f=d.lines[0].id;
+  (d.ops||[]).forEach(function(o){if(!o.line)o.line=f;});
+  (d.items||[]).forEach(function(x){if(!x.line)x.line=f;});
+  return d;
+}
+function lineOf(id){for(var i=0;i<D.lines.length;i++) if(D.lines[i].id===id) return D.lines[i]; return null;}
+function curLine(){if(!lineOf(CL))CL=(D.lines[0]||{}).id||'';return CL;}
+function LOPS(l){l=l||curLine();return D.ops.filter(function(o){return o.line===l;});}
+function LITEMS(l){l=l||curLine();return D.items.filter(function(x){return x.line===l;});}
+function opOf(code,l){l=l||curLine();for(var i=0;i<D.ops.length;i++) if(D.ops[i].op===code&&D.ops[i].line===l) return D.ops[i]; return null;}
+function itemsOf(code,l){l=l||curLine();return D.items.filter(function(x){return x.op===code&&x.line===l;});}
+function multi(){return D.lines.length>1;}
+function opUrl(op,l){l=l||curLine();return (l==='L1'?'#/op/':'#/l/'+encodeURIComponent(l)+'/op/')+encodeURIComponent(op);}
+function lineHome(l){l=l||curLine();return multi()?'#/l/'+encodeURIComponent(l):'#/';}
+function lineName(l){var x=lineOf(l||curLine());return x?x.name:'';}
 function save(){D.edited=Date.now();D.updated=new Date().toISOString().slice(0,16).replace('T',' ');localStorage.setItem(LS_KEY,JSON.stringify(D));cloudSchedule();}
 
 /* ───────── ☁ 깃허브 자동 저장 : data.json (암호화 그대로) ───────── */
@@ -296,22 +331,32 @@ function header(title,sub,backTo){
 }
 
 /* ───────── 홈 : 공정 목록 ───────── */
+function vLines(){
+  var html=header(D.title||'EP 보전 조치영상','Equipment Error Guide · 라인 선택',null)+'<div class="wrap">';
+  if(isAdmin()) html+='<button class="btn" data-go="#/admin" style="margin-top:14px">✎ 에러 등록 · 관리 (Admin)</button>';
+  html+='<div class="hint">설비 옆 <b>QR 코드</b>를 찍으면 해당 공정의 에러 목록이 바로 열립니다.<br>QR이 없으면 아래에서 <b>라인</b>을 고르세요.</div><div class="sec">라인 선택 · Lines ('+D.lines.length+')</div><div class="lgrid">';
+  D.lines.forEach(function(l){var no=LOPS(l.id).length,ni=LITEMS(l.id).length;
+    html+='<a class="ltile" href="#/l/'+encodeURIComponent(l.id)+'"><div class="ln">'+esc(l.name)+'</div><div class="lc">공정 <b>'+no+'</b> · 에러 <b>'+ni+'</b></div><span class="arr">›</span></a>';});
+  html+='</div>'+foot()+'</div>';
+  app.innerHTML=html;
+}
 function vHome(){
   var q=(vHome.q||'').toLowerCase();
-  var html=header(D.title||'EP 보전 조치영상','Equipment Error Guide · '+(D.line||''),null)+'<div class="wrap">';
+  var html=header(multi()?lineName():(D.title||'EP 보전 조치영상'),multi()?(D.title||'EP 보전 조치영상'):'Equipment Error Guide · '+lineName(),multi()?'#/':null)+'<div class="wrap">';
   if(isAdmin()) html+='<button class="btn" data-go="#/admin/add" style="margin-top:14px">✎ 에러 등록 · 관리 (Admin)</button>';
   html+='<input class="search" id="q" placeholder="🔍 공정번호 / 에러 검색 (예: OP90, 토출)" value="'+esc(vHome.q||'')+'">';
   if(q){
-    var hits=D.items.filter(function(x){var o=opOf(x.op)||{};return (x.op+' '+x.ep+' '+x.title+' '+x.desc+' '+(o.name||'')).toLowerCase().indexOf(q)>=0;});
+    var hits=LITEMS().filter(function(x){var o=opOf(x.op)||{};return (x.op+' '+x.ep+' '+x.title+' '+x.desc+' '+(o.name||'')).toLowerCase().indexOf(q)>=0;});
     html+='<div class="sec">검색 결과 '+hits.length+'건</div>'+errTable(hits);
   }else{
     html+='<div class="hint">설비 옆 <b>QR 코드</b>를 찍으면 해당 공정의 에러 목록이 바로 열립니다.<br>Scan the QR beside the machine to open its error list.</div>';
-    var groups=[];D.ops.forEach(function(o){var g=o.group||'기타';if(groups.indexOf(g)<0)groups.push(g);});
+    var groups=[];LOPS().forEach(function(o){var g=o.group||'기타';if(groups.indexOf(g)<0)groups.push(g);});
+    if(!groups.length) html+='<div class="empty">이 라인에는 아직 공정이 없습니다.'+(isAdmin()?'<br>관리자 화면 「② 라인·공정」에서 추가하세요.':'')+'</div>';
     groups.forEach(function(g){
       html+='<div class="sec">'+esc(g)+'</div><div class="grid">';
-      D.ops.filter(function(o){return (o.group||'기타')===g;}).forEach(function(o){
+      LOPS().filter(function(o){return (o.group||'기타')===g;}).forEach(function(o){
         var n=itemsOf(o.op).length;
-        html+='<a class="tile'+(n?'':' zero')+'" href="#/op/'+encodeURIComponent(o.op)+'"><span class="cnt">'+n+'</span><div class="op">'+esc(o.op)+'</div><div class="nm">'+esc(o.name)+'</div></a>';
+        html+='<a class="tile'+(n?'':' zero')+'" href="'+opUrl(o.op)+'"><span class="cnt">'+n+'</span><div class="op">'+esc(o.op)+'</div><div class="nm">'+esc(o.name)+'</div></a>';
       });
       html+='</div>';
     });
@@ -334,9 +379,9 @@ function errTable(list,admin){
 }
 function vOp(code){
   var o=opOf(code);
-  if(!o){app.innerHTML=header('공정 없음','',"#/")+'<div class="wrap"><div class="empty" style="margin-top:20px">등록되지 않은 공정입니다: '+esc(code)+'</div></div>';return;}
+  if(!o){app.innerHTML=header('공정 없음','',lineHome())+'<div class="wrap"><div class="empty" style="margin-top:20px">등록되지 않은 공정입니다: '+esc(code)+'</div></div>';return;}
   var list=itemsOf(code);
-  var html=header(o.op+' 에러 목록','Error list',"#/")+'<div class="wrap">'+
+  var html=header(o.op+' 에러 목록',multi()?lineName():'Error list',lineHome())+'<div class="wrap">'+
     '<div class="ophead"><div class="op">'+esc(o.op)+'</div><div class="nm">'+esc(o.name)+'</div>'+(o.en?'<div class="en">'+esc(o.en)+'</div>':'')+'</div>'+
     '<div class="sec">발생한 에러를 누르세요 · Tap the error ('+list.length+')</div>'+
     errTable(list)+
@@ -349,15 +394,15 @@ function vOp(code){
 function vVideo(id){
   var x=D.items.filter(function(i){return i.id===id;})[0];
   if(!x){go('#/');return;}
-  var o=opOf(x.op)||{op:x.op,name:''};var yid=ytId(x.url);
-  var html=header(o.op+' · 조치 영상','Fix video','#/op/'+encodeURIComponent(o.op))+'<div class="wrap">'+
+  CL=x.line||curLine();var o=opOf(x.op)||{op:x.op,name:''};var yid=ytId(x.url);
+  var html=header(o.op+' · 조치 영상',multi()?lineName():'Fix video',opUrl(o.op))+'<div class="wrap">'+
     '<div class="vid">'+(yid?'<iframe src="https://www.youtube-nocookie.com/embed/'+yid+'?rel=0&playsinline=1&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="조치 영상"></iframe>':'<div class="ph"><div><div style="font-size:40px">🎬</div><b style="color:#fff">영상 준비중</b><br>보전 담당자에게 연락하세요</div></div>')+'</div>'+
     (yid?'<a class="btn" href="https://youtu.be/'+yid+'" target="_blank" rel="noopener">▶ YouTube 앱으로 크게 보기</a>':'')+
     '<div class="card"><span class="cd">'+esc(x.ep)+'</span>'+'<h2>'+esc(x.title)+'</h2>'+
-      '<div class="lb">공정 · Process</div><p>'+esc(o.op+' '+o.name)+'</p>'+
+      '<div class="lb">공정 · Process</div><p>'+esc((multi()?lineName()+' · ':'')+o.op+' '+o.name)+'</p>'+
       (x.desc?'<div class="lb">조치 내용 · Action</div><p>'+esc(x.desc)+'</p>':'')+
     '</div>'+
-    '<a class="btn ol" href="#/op/'+encodeURIComponent(o.op)+'">‹ 에러 목록으로</a>'+
+    '<a class="btn ol" href="'+opUrl(o.op)+'">‹ 에러 목록으로</a>'+
     foot()+'</div>';
   app.innerHTML=html;
 }
@@ -369,20 +414,24 @@ function vAdmin(){
   if(!isAdmin()){vLogin();return;}
   var html=header('관리자 (입력자)','Admin · 등록/수정','#/')+'<div class="wrap">'+
     cloudBanner()+
-    '<div class="tabs"><button data-tab="err" class="'+(tab==='err'?'on':'')+'">① 에러</button><button data-tab="ops" class="'+(tab==='ops'?'on':'')+'">② 공정</button><button data-tab="qr" class="'+(tab==='qr'?'on':'')+'">③ QR</button><button data-tab="pub" class="'+(tab==='pub'?'on':'')+'">④ 배포</button></div>';
+    '<div class="lbar"><label>작업 라인</label><select id="a_line">'+D.lines.map(function(l){return '<option value="'+esc(l.id)+'"'+(l.id===curLine()?' selected':'')+'>'+esc(l.name)+' ('+LOPS(l.id).length+'공정 · '+LITEMS(l.id).length+'건)</option>';}).join('')+'</select><button class="btn dk sm" id="a_newline">+ 라인 추가</button></div>'+
+    '<div class="tabs"><button data-tab="err" class="'+(tab==='err'?'on':'')+'">① 에러</button><button data-tab="ops" class="'+(tab==='ops'?'on':'')+'">② 라인·공정</button><button data-tab="qr" class="'+(tab==='qr'?'on':'')+'">③ QR</button><button data-tab="pub" class="'+(tab==='pub'?'on':'')+'">④ 배포</button></div>';
   if(tab==='err') html+=aErr(); else if(tab==='ops') html+=aOps(); else if(tab==='qr') html+=aQr(); else html+=aPub();
   html+='</div>';
   app.innerHTML=html;
   app.querySelectorAll('[data-tab]').forEach(function(b){b.onclick=function(){tab=b.dataset.tab;editId=null;vAdmin();window.scrollTo(0,0);};});
+  $('#a_line').onchange=function(){CL=this.value;editId=null;aErr.filter='';aErr.lastOp='';aQr.sel='';try{sessionStorage.setItem('epqr.cl',CL);}catch(e){}vAdmin();toast(lineName()+' 라인');};
+  $('#a_newline').onclick=function(){tab='ops';vAdmin();var n=$('#l_new');if(n){n.focus();n.scrollIntoView({block:'center'});}};
   if(tab==='err') bErr(); else if(tab==='ops') bOps(); else if(tab==='qr') bQr(); else bPub();
 }
 function nextEp(){return 'EP-'+String((D.seq||0)+1).padStart(3,'0');}
-function opOptions(sel){return D.ops.map(function(o){return '<option value="'+esc(o.op)+'"'+(o.op===sel?' selected':'')+'>'+esc(o.op+'  '+o.name)+'</option>';}).join('');}
+function opOptions(sel){return LOPS().map(function(o){return '<option value="'+esc(o.op)+'"'+(o.op===sel?' selected':'')+'>'+esc(o.op+'  '+o.name)+'</option>';}).join('');}
 function aErr(){
-  var x=editId?D.items.filter(function(i){return i.id===editId;})[0]:{op:(aErr.lastOp||(D.ops[0]||{}).op),title:'',desc:'',url:''};
+  var x=editId?D.items.filter(function(i){return i.id===editId;})[0]:{op:(opOf(aErr.lastOp)?aErr.lastOp:(LOPS()[0]||{}).op),title:'',desc:'',url:''};
   var f=aErr.filter||'';
-  var list=D.items.filter(function(i){return !f||i.op===f;});
-  return '<div class="sec">'+(editId?'에러 수정':'새 에러 등록')+'</div><div class="panel">'+
+  var list=LITEMS().filter(function(i){return !f||i.op===f;});
+  if(!LOPS().length) return '<div class="banner" style="background:#333;color:#fff">「'+esc(lineName())+'」 라인에 공정이 없습니다. 「② 라인·공정」 탭에서 공정을 먼저 추가하세요.</div>';
+  return '<div class="sec">'+(editId?'에러 수정':'새 에러 등록')+' · '+esc(lineName())+'</div><div class="panel">'+
     '<div class="fld"><label>① 공정번호</label><select id="f_op">'+opOptions(x.op)+'</select></div>'+
     '<div class="fld"><label>② EP 번호 (입력순 자동 부여)</label><input value="'+esc(editId?x.ep:nextEp())+'" disabled style="color:var(--y);font-weight:900"></div>'+
     '<div class="fld"><label>③ 에러 내용 (화면에 보이는 제목)</label><input id="f_title" value="'+esc(x.title)+'" placeholder="예: RTV 드럼 잔량 부족 알람"></div>'+
@@ -403,7 +452,7 @@ function bErr(){
   $('#f_save').onclick=function(){
     var t=$('#f_title').value.trim();if(!t){toast('에러 내용을 입력하세요');$('#f_title').focus();return;}
     if(u.value.trim()&&!ytId(u.value)){toast('YouTube 링크를 확인하세요');return;}
-    var rec={op:$('#f_op').value,title:t,desc:$('#f_desc').value.trim(),url:u.value.trim()};
+    var rec={line:curLine(),op:$('#f_op').value,title:t,desc:$('#f_desc').value.trim(),url:u.value.trim()};
     aErr.lastOp=rec.op;
     if(editId){var x=D.items.filter(function(i){return i.id===editId;})[0];Object.assign(x,rec);toast('수정했습니다');}
     else{rec.id='e'+Date.now().toString(36);rec.ep=nextEp();D.seq=(D.seq||0)+1;D.items.push(rec);toast(rec.ep+' 등록했습니다');}
@@ -415,37 +464,51 @@ function bErr(){
   app.querySelectorAll('[data-del]').forEach(function(b){b.onclick=function(){var x=D.items.filter(function(i){return i.id===b.dataset.del;})[0];if(confirm('삭제할까요?\n'+x.ep+' · '+x.op+' · '+x.title+'\n(EP 번호는 재사용하지 않습니다)')){D.items=D.items.filter(function(i){return i!==x;});save();vAdmin();}};});
 }
 function aOps(){
-  return '<div class="sec">공정 추가</div><div class="panel">'+
+  return '<div class="sec">라인 관리 ('+D.lines.length+')</div><div class="panel">'+
+    D.lines.map(function(l,i){return '<div class="arow lrow"><span class="op num'+(l.id===curLine()?'':' off')+'">'+(i+1)+'</span><input class="lname" data-ln="'+esc(l.id)+'" value="'+esc(l.name)+'" aria-label="라인 이름"><small class="ls">공정 '+LOPS(l.id).length+'개 · 에러 '+LITEMS(l.id).length+'건'+(l.id===curLine()?' · 작업 중':'')+'</small><button class="ic" data-lup="'+i+'" aria-label="위로">↑</button><button class="ic" data-lrm="'+esc(l.id)+'" aria-label="라인 삭제">✕</button></div>';}).join('')+
+    '<div class="fld"><label>새 라인 이름</label><input id="l_new" placeholder="예: A432 REAR MOUNT"></div>'+
+    '<button class="btn" id="l_add">+ 라인 추가</button>'+
+    '<div class="msg" style="color:#999;font-size:13px;margin-top:8px">이름 칸을 고치면 바로 저장됩니다. 라인을 지우면 그 라인의 공정·에러도 모두 지워집니다.</div></div>'+
+    '<div class="sec">공정 추가 · '+esc(lineName())+'</div><div class="panel">'+
     '<div class="fld"><label>공정번호</label><input id="o_op" placeholder="예: OP90-1"></div>'+
     '<div class="fld"><label>공정명 (한글)</label><input id="o_nm" placeholder="예: 실런트 디스펜싱 1"></div>'+
     '<div class="fld"><label>공정명 (영문, 선택)</label><input id="o_en" placeholder="Sealant Dispensing 1"></div>'+
-    '<div class="fld"><label>라인 구분</label><input id="o_gr" list="grs" placeholder="예: 조립라인"><datalist id="grs">'+D.ops.map(function(o){return o.group;}).filter(function(v,i,a){return v&&a.indexOf(v)===i;}).map(function(g){return '<option value="'+esc(g)+'">';}).join('')+'</datalist></div>'+
+    '<div class="fld"><label>라인 구분</label><input id="o_gr" list="grs" placeholder="예: 조립라인"><datalist id="grs">'+LOPS().map(function(o){return o.group;}).filter(function(v,i,a){return v&&a.indexOf(v)===i;}).map(function(g){return '<option value="'+esc(g)+'">';}).join('')+'</datalist></div>'+
     '<button class="btn" id="o_add">+ 공정 추가</button></div>'+
-    '<div class="sec">공정 목록 ('+D.ops.length+')</div>'+
-    D.ops.map(function(o,i){return '<div class="arow"><span class="op">'+esc(o.op)+'</span><span class="tx">'+esc(o.name)+'<small>'+esc((o.group||'')+' · 에러 '+itemsOf(o.op).length+'건')+'</small></span><button class="ic" data-up="'+i+'" aria-label="위로">↑</button><button class="ic" data-rm="'+i+'" aria-label="삭제">✕</button></div>';}).join('');
+    '<div class="sec">공정 목록 · '+esc(lineName())+' ('+LOPS().length+')</div>'+
+    LOPS().map(function(o,i){return '<div class="arow"><span class="op">'+esc(o.op)+'</span><span class="tx">'+esc(o.name)+'<small>'+esc((o.group||'')+' · 에러 '+itemsOf(o.op).length+'건')+'</small></span><button class="ic" data-up="'+i+'" aria-label="위로">↑</button><button class="ic" data-rm="'+i+'" aria-label="삭제">✕</button></div>';}).join('');
 }
 function bOps(){
   $('#o_add').onclick=function(){
     var op=$('#o_op').value.trim().toUpperCase().replace(/\s+/g,'');if(!op){toast('공정번호를 입력하세요');return;}
-    if(opOf(op)){toast('이미 있는 공정번호입니다');return;}
-    D.ops.push({op:op,name:$('#o_nm').value.trim(),en:$('#o_en').value.trim(),group:$('#o_gr').value.trim()||'기타'});save();vAdmin();toast(op+' 추가');
+    if(opOf(op)){toast('이 라인에 이미 있는 공정번호입니다');return;}
+    D.ops.push({line:curLine(),op:op,name:$('#o_nm').value.trim(),en:$('#o_en').value.trim(),group:$('#o_gr').value.trim()||'기타'});save();vAdmin();toast(op+' 추가');
   };
-  app.querySelectorAll('[data-up]').forEach(function(b){b.onclick=function(){var i=+b.dataset.up;if(i>0){var t=D.ops[i];D.ops[i]=D.ops[i-1];D.ops[i-1]=t;save();vAdmin();}};});
-  app.querySelectorAll('[data-rm]').forEach(function(b){b.onclick=function(){var o=D.ops[+b.dataset.rm];var n=itemsOf(o.op).length;if(confirm(o.op+' 공정을 삭제할까요?'+(n?'\n등록된 에러 '+n+'건도 함께 삭제됩니다.':''))){D.ops.splice(+b.dataset.rm,1);D.items=D.items.filter(function(i){return i.op!==o.op;});save();vAdmin();}};});
+  app.querySelectorAll('[data-up]').forEach(function(b){b.onclick=function(){var L=LOPS(),i=+b.dataset.up;if(i>0){var a=D.ops.indexOf(L[i]),c=D.ops.indexOf(L[i-1]);D.ops[a]=L[i-1];D.ops[c]=L[i];save();vAdmin();}};});
+  $('#l_add').onclick=function(){var nm=$('#l_new').value.trim();if(!nm){toast('라인 이름을 입력하세요');$('#l_new').focus();return;}
+    if(D.lines.some(function(l){return l.name===nm;})){toast('같은 이름의 라인이 있습니다');return;}
+    D.lseq=(D.lseq||D.lines.length)+1;var id='L'+D.lseq;while(lineOf(id)){D.lseq++;id='L'+D.lseq;}
+    D.lines.push({id:id,name:nm});CL=id;try{sessionStorage.setItem('epqr.cl',CL);}catch(e){}save();vAdmin();toast(nm+' 라인 추가 · 이제 공정을 추가하세요');var o=$('#o_op');if(o)o.focus();};
+  app.querySelectorAll('[data-ln]').forEach(function(inp){inp.onchange=function(){var l=lineOf(inp.dataset.ln),v=inp.value.trim();if(!v){inp.value=l.name;toast('이름을 비울 수 없습니다');return;}l.name=v;save();vAdmin();toast('라인 이름을 바꿨습니다');};});
+  app.querySelectorAll('[data-lup]').forEach(function(b){b.onclick=function(){var i=+b.dataset.lup;if(i>0){var t=D.lines[i];D.lines[i]=D.lines[i-1];D.lines[i-1]=t;save();vAdmin();}};});
+  app.querySelectorAll('[data-lrm]').forEach(function(b){b.onclick=function(){var l=lineOf(b.dataset.lrm);if(D.lines.length<2){toast('라인은 최소 1개 있어야 합니다');return;}
+    var no=LOPS(l.id).length,ni=LITEMS(l.id).length;
+    if(confirm('「'+l.name+'」 라인을 삭제할까요?'+(no||ni?'\n공정 '+no+'개 · 에러 '+ni+'건도 함께 삭제됩니다.':''))){D.lines=D.lines.filter(function(x){return x!==l;});D.ops=D.ops.filter(function(o){return o.line!==l.id;});D.items=D.items.filter(function(x){return x.line!==l.id;});if(CL===l.id)CL=D.lines[0].id;save();vAdmin();toast('라인을 삭제했습니다');}};});
+  app.querySelectorAll('[data-rm]').forEach(function(b){b.onclick=function(){var o=LOPS()[+b.dataset.rm];var n=itemsOf(o.op).length;if(confirm(o.op+' 공정을 삭제할까요?'+(n?'\n등록된 에러 '+n+'건도 함께 삭제됩니다.':''))){D.ops.splice(+b.dataset.rm,1);D.items=D.items.filter(function(i){return i.op!==o.op;});save();vAdmin();}};});
 }
 function baseUrl(){return (D.baseUrl||(/^https?:/.test(location.protocol)?location.href.split('#')[0]:'')).trim();}
 function qrSvg(text){var q=qrcode(0,'M');q.addData(unescape(encodeURIComponent(text)));q.make();return q.createSvgTag({cellSize:4,margin:2,scalable:true});}
 function aQr(){
   var b=baseUrl();
   var sel=aQr.sel||'';
-  var ops=D.ops.filter(function(o){return !sel||o.group===sel;});
+  var ops=LOPS().filter(function(o){return !sel||o.group===sel;});
   return '<div class="noprint"><div class="sec">QR 접속 주소</div><div class="panel">'+
-    '<div class="fld"><label>이 HTML 파일을 올린 웹 주소</label><input id="q_base" value="'+esc(b)+'" placeholder="https://.../ep-qr.html" inputmode="url"><div class="msg">QR = 이 주소 + #/op/공정번호 → 휴대폰으로 찍으면 해당 공정 에러 목록이 바로 열림</div></div>'+
-    '<div class="fld"><label>라벨 출력 범위</label><select id="q_sel"><option value="">전체 공정</option>'+D.ops.map(function(o){return o.group;}).filter(function(v,i,a){return v&&a.indexOf(v)===i;}).map(function(g){return '<option'+(g===sel?' selected':'')+'>'+esc(g)+'</option>';}).join('')+'</select></div>'+
+    '<div class="fld"><label>이 HTML 파일을 올린 웹 주소</label><input id="q_base" value="'+esc(b)+'" placeholder="https://.../ep-qr.html" inputmode="url"><div class="msg">QR = 이 주소 + 라인 + 공정번호 → 휴대폰으로 찍으면 해당 라인·공정 에러 목록이 바로 열림 (첫 라인은 기존 QR 그대로)</div></div>'+
+    '<div class="fld"><label>라벨 출력 범위 · '+esc(lineName())+'</label><select id="q_sel"><option value="">이 라인 전체 공정</option>'+LOPS().map(function(o){return o.group;}).filter(function(v,i,a){return v&&a.indexOf(v)===i;}).map(function(g){return '<option'+(g===sel?' selected':'')+'>'+esc(g)+'</option>';}).join('')+'</select></div>'+
     '<div class="row"><button class="btn" id="q_print">🖨 라벨 인쇄</button></div></div>'+
     (b?'':'<div class="banner">웹 주소를 먼저 입력해야 QR이 만들어집니다.</div>')+
     '<div class="sec">미리보기 ('+ops.length+'장)</div></div>'+
-    (b?'<div class="qrgrid">'+ops.map(function(o){var url=b+'#/op/'+encodeURIComponent(o.op);return '<div class="lbl"><div class="h">EP 보전 · 에러 조치영상</div><div class="qr">'+qrSvg(url)+'</div><div class="op">'+esc(o.op)+'</div><div class="nm">'+esc(o.name)+'</div><div class="s">에러 발생 시 휴대폰으로 스캔<br>Scan when an error occurs</div></div>';}).join('')+'</div>':'');
+    (b?'<div class="qrgrid">'+ops.map(function(o){var url=b+opUrl(o.op);return '<div class="lbl"><div class="h">EP 보전 · 에러 조치영상</div>'+(multi()?'<div class="ln">'+esc(lineName())+'</div>':'')+'<div class="qr">'+qrSvg(url)+'</div><div class="op">'+esc(o.op)+'</div><div class="nm">'+esc(o.name)+'</div><div class="s">에러 발생 시 휴대폰으로 스캔<br>Scan when an error occurs</div></div>';}).join('')+'</div>':'');
 }
 function bQr(){
   $('#q_base').onchange=function(){D.baseUrl=this.value.trim();save();vAdmin();};
@@ -454,14 +517,15 @@ function bQr(){
 }
 function aPub(){
   var ni=D.items.length,nv=D.items.filter(function(i){return ytId(i.url);}).length;
-  return '<div class="sec">현황</div><div class="panel"><div class="fld" style="font-size:15px">공정 <b style="color:var(--y)">'+D.ops.length+'</b>개 · 에러 <b style="color:var(--y)">'+ni+'</b>건 · 영상 연결 <b style="color:var(--y)">'+nv+'</b>건 ('+(ni?Math.round(nv/ni*100):0)+'%)</div></div>'+
+  var per=D.lines.map(function(l){var it=LITEMS(l.id);return '<div style="font-size:14px;color:#ccc;margin-top:4px">· '+esc(l.name)+' : 공정 '+LOPS(l.id).length+' · 에러 '+it.length+' · 영상 '+it.filter(function(i){return ytId(i.url);}).length+'</div>';}).join('');
+  return '<div class="sec">현황</div><div class="panel"><div class="fld" style="font-size:15px">라인 <b style="color:var(--y)">'+D.lines.length+'</b>개 · 공정 <b style="color:var(--y)">'+D.ops.length+'</b>개 · 에러 <b style="color:var(--y)">'+ni+'</b>건 · 영상 연결 <b style="color:var(--y)">'+nv+'</b>건 ('+(ni?Math.round(nv/ni*100):0)+'%)</div>'+per+'</div>'+
     '<div class="sec">☁ 깃허브 자동 저장</div>'+
     (cloudOn()?'<div class="hint">✓ 연결됨 · 저장소 <b>'+esc(repoName())+'</b><br>입력·수정·삭제하면 자동으로 저장되고, 약 1분 뒤 모든 휴대폰에 반영됩니다. (QR 그대로)</div><div class="row"><button class="btn dk sm" id="c_now">지금 저장</button><button class="btn red sm" id="c_off">연결 해제</button></div>'
      :'<div class="hint">처음 한 번만 연결하면, 이후 Admin에서 저장하는 즉시 모든 휴대폰에 반영됩니다.<br>① <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener" style="color:var(--y)">깃허브 토큰 만들기</a> (Fine-grained)<br>② Repository access → <b>Only select repositories</b> → <b>'+esc(repoName()||'ep-qr')+'</b><br>③ Permissions → <b>Contents : Read and write</b><br>④ 만든 토큰(github_pat_…)을 아래에 붙여넣기<br><span style="color:#999">토큰은 admin 비밀번호로 암호화되어 보관됩니다. user 계정으로는 열 수 없습니다.</span></div>'+
       '<div class="fld"><label>깃허브 토큰</label><input id="c_tok" type="password" autocomplete="off" placeholder="github_pat_..."></div><div id="c_msg" class="msg" style="font-size:13px"></div><button class="btn" id="c_link">연결하고 지금 저장</button>')+
     '<div class="sec">기본 설정</div>'+
     '<div class="panel"><div class="fld"><label>라인/화면 제목</label><input id="p_title" value="'+esc(D.title||'')+'"></div>'+
-    '<div class="fld"><label>부제 (라인명)</label><input id="p_line" value="'+esc(D.line||'')+'"></div>'+
+    '<div class="msg" style="color:#999;font-size:13px;margin-top:6px">라인 이름은 「② 라인·공정」 탭에서 바꿉니다.</div>'+
     '<div class="sec">🔒 비밀번호 변경</div><div class="msg" style="color:#999;font-size:13px">바꿀 때는 두 계정 모두 입력하세요. 적용되면 모든 휴대폰이 새 비밀번호로 다시 로그인해야 합니다.</div>'+
     '<div class="fld"><label>admin 새 비밀번호</label><input id="p_npa" type="password" autocomplete="new-password"></div>'+
     '<div class="fld"><label>user 새 비밀번호</label><input id="p_npu" type="password" autocomplete="new-password"></div>'+
@@ -472,7 +536,7 @@ function aPub(){
 }
 function dl(name,text,type){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:type}));a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);}
 function bPub(){
-  ['title','line'].forEach(function(k){$('#p_'+k).onchange=function(){D[k]=this.value.trim();save();};});
+  ['title'].forEach(function(k){$('#p_'+k).onchange=function(){D[k]=this.value.trim();save();};});
   if($('#c_now'))$('#c_now').onclick=function(){cloudPush().then(function(ok){toast(ok?'☁ 저장했습니다':'저장 실패');});};
   if($('#c_off'))$('#c_off').onclick=function(){if(confirm('자동 저장 연결을 해제할까요?\n(깃허브의 토큰도 삭제하는 것을 권장합니다)')){getTok().then(function(t){CS.tok=t;RAW.adm.ct='';RAW.adm.iv='';return cloudPush();}).then(function(ok){CS.tok='';toast(ok?'연결을 해제했습니다':'해제 실패: '+CS.msg);vAdmin();});}};
   if($('#c_link'))$('#c_link').onclick=function(){
@@ -509,8 +573,8 @@ function bPub(){
   };
   $('#p_json').onclick=function(){dl('ep-qr-backup_'+new Date().toISOString().slice(0,10)+'.json',JSON.stringify(D,null,1),'application/json');};
   $('#p_imp').onclick=function(){$('#p_file').click();};
-  $('#p_file').onchange=function(){var f=this.files[0];if(!f)return;f.text().then(function(t){try{var o=JSON.parse(t);if(!o.ops||!o.items)throw 0;D=o;save();vAdmin();toast('불러왔습니다');}catch(e){toast('올바른 백업 파일이 아닙니다');}});};
-  $('#p_reset').onclick=function(){if(confirm('저장 안 된 변경을 버리고 현재 배포본으로 되돌릴까요?')){localStorage.removeItem(LS_KEY);D=clone(EMBED);vAdmin();}};
+  $('#p_file').onchange=function(){var f=this.files[0];if(!f)return;f.text().then(function(t){try{var o=JSON.parse(t);if(!o.ops||!o.items)throw 0;D=norm(o);save();vAdmin();toast('불러왔습니다');}catch(e){toast('올바른 백업 파일이 아닙니다');}});};
+  $('#p_reset').onclick=function(){if(confirm('저장 안 된 변경을 버리고 현재 배포본으로 되돌릴까요?')){localStorage.removeItem(LS_KEY);D=norm(clone(EMBED));vAdmin();}};
   $('#p_out').onclick=logout;
 }
 
@@ -519,12 +583,14 @@ app.addEventListener('click',function(e){var t=e.target.closest('[data-go]');if(
 function route(){
   if(!D&&location.hash.indexOf('logout')<0)return;
   var h=decodeURIComponent(location.hash.replace(/^#\/?/,'').split('?')[0]);var p=h.split('/');
-  if(p[0]==='op') vOp(p.slice(1).join('/').toUpperCase());
+  if(p[0]==='l'&&lineOf(p[1])){CL=p[1];if(p[2]==='op')vOp(p.slice(3).join('/').toUpperCase());else vHome();}
+  else if(p[0]==='op'){var oc=p.slice(1).join('/').toUpperCase();CL=lineOf('L1')?'L1':curLine();if(!opOf(oc)){var f=D.ops.filter(function(o){return o.op===oc;})[0];if(f)CL=f.line;}vOp(oc);}
   else if(p[0]==='v') vVideo(p[1]);
   else if(p[0]==='admin'&&p[1]==='add'){tab='err';editId=null;if(p[2])aErr.lastOp=p.slice(2).join('/');history.replaceState(null,'','#/admin');vAdmin();var t=document.getElementById('f_title');if(t&&isAdmin()){t.focus();t.scrollIntoView({block:'center'});}return;}
   else if(p[0]==='admin') vAdmin();
   else if(p[0]==='logout') {logout();return;}
-  else vHome();
+  else if(multi()) vLines();
+  else {CL=D.lines[0].id;vHome();}
   if(p[0]!=='admin') window.scrollTo(0,0);
 }
 function boot(){if(RAW.enc) resume(); else {ROLE='admin';start(RAW);}}
